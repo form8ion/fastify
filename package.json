@@ -77,5 +77,9 @@
     "rollup-plugin-auto-external": "2.0.0",
     "vitest": "4.0.18",
     "vitest-when": "0.10.0"
+  },
+  "dependencies": {
+    "@form8ion/cucumber-scaffolder": "^5.1.0",
+    "deepmerge": "^4.3.1"
   }
 }

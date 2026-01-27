@@ -1,4 +1,10 @@
-// eslint-disable-next-line no-empty-pattern
-export default function scaffold({}) {
-  return {dependencies: {javascript: {production: ['fastify']}}};
+import deepmerge from 'deepmerge';
+
+import {scaffold as scaffoldTesting} from './testing/index.js';
+
+export default async function scaffold({projectRoot, tests}) {
+  return deepmerge(
+    await scaffoldTesting({projectRoot, tests}),
+    {dependencies: {javascript: {production: ['fastify']}}}
+  );
 }

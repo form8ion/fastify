@@ -15,6 +15,8 @@ form8ion plugin for Fastify applications
 * [Usage](#usage)
   * [Installation](#installation)
   * [Example](#example)
+    * [Import](#import)
+    * [Execute](#execute)
 * [Contributing](#contributing)
   * [Dependencies](#dependencies)
   * [Verification](#verification)
@@ -47,7 +49,7 @@ import {scaffold} from '@form8ion/fastify';
 
 ```javascript
 (async () => {
-  await scaffold({projectRoot: process.cwd()});
+  await scaffold({projectRoot: process.cwd(), tests: {integration: true}});
 })();
 ```
 

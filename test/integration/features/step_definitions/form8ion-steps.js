@@ -7,7 +7,7 @@ import assert from 'node:assert';
 import * as plugin from '@form8ion/fastify';
 
 When('the fastify plugin is compared to form8ion plugin conventions', async function () {
-  await plugin.scaffold({projectRoot: this.projectRoot});
+  await plugin.scaffold({projectRoot: this.projectRoot, tests: {}});
 });
 
 Then('the public interface is compatible with the plugin schema', async function () {
